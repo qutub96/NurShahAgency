@@ -1,0 +1,119 @@
+*"Build a modern, professional static website for Nurshah Export, an import-export commission agency based in Turkey and Pakistan.
+
+Pages Required:
+
+Home
+
+About
+
+Services
+
+Products (Cotton & Yarn focused)
+
+Contact
+
+Portfolio (placeholder for later updates)
+
+Layout & Visual Hierarchy:
+
+Follow the golden ratio for content flow: start from top-left (logo + navigation) → guide attention to the center (headline, subheadline, CTA) → then to the hero image.
+
+Hero image and CTA must align with golden ratio proportions.
+
+Layout must be minimalist, corporate, and easy to navigate.
+
+Branding & Logo:
+
+Create a minimal, modern logo for “Nurshah Export.”
+
+Place logo top-left with navigation.
+
+Logo should be simple, geometric, timeless, and match the cotton/yarn/global trade theme.
+
+Design Guidelines:
+
+Color scheme: Lemon Yellow + Tea Pink as primaries, balanced with white and gray neutrals. Use yellow for trust highlights, tea pink for CTA accents.
+
+Typography: Montserrat and Roboto for clean body text. Kenyan Coffee for bold, stylish section headings.
+
+Style: Minimalist, light mode, professional. Full-width hero, clean grid sections, strong CTAs.
+
+Animations: Subtle (fade-ins, hover effects, smooth transitions). No flashy effects.
+
+Imagery: Realistic global trade visuals — ports, cotton bales, yarn spools, containers, handshake, logistics. Avoid fake stock photography.
+
+Must be mobile responsive.
+
+Homepage Content:
+
+Hero Headline: “We Weave Global Connections”
+
+Subheadline: Reliable cotton & yarn brokerage — connecting suppliers and buyers across Turkey, Pakistan, China, Europe, and the US.
+
+CTA Button: “Start Trading with Us” → links to Contact page.
+
+Trust Section: Icons for “Trusted Network,” “Global Reach,” “Smooth Deals.”
+
+Highlight Products: Cotton & Cotton Yarn with images.
+
+Quick About Teaser: “Nurshah Export is your trusted partner for sourcing cotton and yarn with transparency and efficiency.” → links to About page.
+
+About Page:
+
+Headline: “Your Global Trade Partner”
+
+Short text: Import-export brokers specializing in cotton & yarn. Based in Turkey and Pakistan, with networks across China, Europe, and the US. Trusted, profitable, low-risk deals.
+
+Services Page:
+
+Headline: “Our Services — Built on Trust”
+
+Import/Export Brokerage
+
+Supplier-Buyer Matchmaking
+
+Negotiation & Deal Facilitation
+
+Risk Reduction in International Trade
+
+Products Page:
+
+Headline: “Our Core Products”
+
+Cotton (raw, processed)
+
+Cotton Yarn (various counts, quality grades)
+
+Visuals: cotton bales, yarn cones, textile mills.
+
+Contact Page:
+
+Headline: “Let’s Talk Business”
+
+Simple contact form: Name, Email, Country, Message.
+
+WhatsApp Business button for direct inquiries.
+
+Social links: LinkedIn + WhatsApp.
+
+Optional Google Maps embed for Turkey & Pakistan offices.
+
+Contact Details:
+
+WhatsApp: +90 (537) 748 99 78
+
+Email: info@nurshah.com
+
+Extra Features:
+
+All text must be concise, scannable, and engaging.
+
+Every CTA should encourage contacting Nurshah Export.
+
+Portfolio page placeholder for future expansion.
+
+Optimized for speed, SEO, and international business appeal.
+
+Final Goal:
+
+A polished, international standard website with professional aesthetics, golden-ratio-driven layout, a minimal logo, and engaging design that builds trust and attracts clients in the global cotton & yarn trade."*
